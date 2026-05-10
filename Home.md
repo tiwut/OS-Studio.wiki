@@ -8,7 +8,7 @@ If you are new here, check out the following pages to get up and running:
 
 * [[Installation]] - Learn how to set up OS-Studio on your machine (both Web and Native versions).
 * [[Features]] - Discover the powerful tools and functionalities included in OS-Studio.
-* [[QEMU-Integration]] - Understand how to configure and run your custom OS builds using the QEMU UI.
+* [[QEMU‐Integration]] - Understand how to configure and run your custom OS builds using the QEMU UI.
 
 ## Why OS-Studio?
 
