@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Installation]]
 * [[Features]]
-* [[QEMU Integration]]
+* [[QEMU‐Integration]]
