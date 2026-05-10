@@ -1,5 +1,3 @@
-# Installation
-
 OS-Studio can be run either as a web application (accessible via your browser) or as a native desktop application using the Qt6 launcher.
 
 ## Web / Node.js Version
