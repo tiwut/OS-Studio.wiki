@@ -1,4 +1,4 @@
-Welcome to the OS-Studio Wiki!
+# Welcome to the OS-Studio Wiki!
 
 OS-Studio is a web-based and native desktop Integrated Development Environment (IDE) tailored specifically for Operating System development.
 
